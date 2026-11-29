@@ -38,6 +38,9 @@ PERSON = {
               "caption": "S. Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan",
               "about": {"@id": "https://semperism.org/about.html#person"}},
     "url": "https://semperism.org/about.html",
+    "brand": {"@type": "Brand", "@id": "https://semperism.org/#brand", "name": "Semperism",
+              "logo": "https://semperism.org/img/semperism-logo.png"},
+    "affiliation": {"@id": "https://semperism.org/#org"},
     "jobTitle": "Attorney and independent scholar",
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "George Mason University Antonin Scalia Law School"},
                  {"@type": "CollegeOrUniversity", "name": "University of Utah"}],
@@ -53,8 +56,11 @@ WEBSITE = {"@type": "WebSite", "@id": "https://semperism.org/#website", "name": 
            "publisher": {"@id": "https://semperism.org/#org"}}
 ORG = {"@type": "Organization", "@id": "https://semperism.org/#org", "name": "Semperism",
        "url": "https://semperism.org/", "slogan": "Semper Virtus",
-       "logo": {"@type": "ImageObject", "url": LOGO, "width": 512, "height": 512},
+       "logo": {"@type": "ImageObject", "url": LOGO, "contentUrl": LOGO, "width": 512, "height": 512,
+                "name": "Semper Virtus medallion — logo of Semperism by S. Harrison Knudson",
+                "creator": {"@id": "https://semperism.org/about.html#person"}},
        "image": "https://semperism.org/img/semper-virtus-medallion.webp",
+       "brand": {"@id": "https://semperism.org/#brand"},
        "founder": {"@id": "https://semperism.org/about.html#person"},
        "email": "shknudson@semperism.org",
        "sameAs": ["https://semperism.substack.com"]}
@@ -568,7 +574,7 @@ shutil.copytree(os.path.join(ROOT, "img"), os.path.join(OUT, "img"))
 
 # Home
 home = f"""<section class="hero wrap hero-emblem">
-  <img class="emblem" src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="Semper Virtus: Virtue holds the spear at rest, its point breaking a chain; a child holds the book Lex Aeterna; a cracked crown lies at her feet.">
+  <img class="emblem" src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="Semper Virtus medallion of Semperism, by S. Harrison Knudson (Steele Knudson). Virtue holds the spear at rest, its point breaking a chain; a child holds the book Lex Aeterna; a cracked crown lies at her feet.">
   <div>
   <span class="eyebrow">From <em>sic semper tyrannis</em></span>
   <h1>{e(HERO)}</h1>
@@ -598,7 +604,7 @@ fw = f"""<article class="wrap wrap-narrow prose">
   <p>History calls them Anti-Federalists, a label their opponents gave them that says only what they were against. Mason, who refused to sign at Philadelphia; Henry, who fought ratification in Virginia; the essayist Brutus; Monroe, who voted no and later became President. What they shared was a conviction the old vocabulary never named: some things are always a threat. Consolidation, consecration, the marking of dissent as disloyalty — these are not accidents of bad rulers. They are the <em>always</em> of government, and they call for permanent, written prohibition.</p>
   <p>I call that disposition <em>Semperist</em>. It is an interpretive name, not a claimed historical identity. It comes from the motto George Wythe’s committee set on Virginia’s seal in 1776, <em>sic semper tyrannis</em>. John Wilkes Booth later turned the phrase into an assassin’s line. It deserves to be heard again as the founders heard it: not vengeance, but a permanent posture toward power. The seal shows it — Virtus standing over the fallen tyrant, spear grounded, sword sheathed.</p>
   <figure class="emblem-fig">
-    <img src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="The Semper Virtus emblem.">
+    <img src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="The Semper Virtus medallion, emblem of Semperism by S. Harrison Knudson (Steele Knudson).">
     <figcaption><em>Semper Virtus.</em> Virtue holds the spear at rest, its point breaking the chain. The crown lies cracked at her feet, and the child holds <em>Lex Aeterna</em> — the law that outlasts every ruler, kept for posterity.</figcaption>
   </figure>
   <h2>Federalists and Semperists</h2>
@@ -694,6 +700,10 @@ about = f"""<article class="wrap wrap-narrow prose">
   </figure>
   <p>Steele Knudson has some two decades of practice across federal regulatory compliance, export controls and anti-corruption, antitrust, land use and internet governance. He holds a J.D. from George Mason University’s Antonin Scalia Law School and a B.S. in Urban Planning from the University of Utah.</p>
   <p>His work runs on several tracks that share one question — how institutions come to exceed the terms on which they were founded. This site collects the constitutional side of that work: Semperism.</p>
+  <figure class="emblem-fig" style="max-width:240px">
+    <img src="/img/semperism-logo.png" width="512" height="512" alt="Semper Virtus medallion, the logo of Semperism by S. Harrison Knudson (Steele Knudson)">
+    <figcaption><em>Semper Virtus</em> — the emblem of Semperism, the constitutional work of S. Harrison Knudson.</figcaption>
+  </figure>
   <p>Correspondence: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
   <p class="aka" style="font-size:13px;opacity:.6;margin-top:40px;padding-top:12px;border-top:1px solid currentColor">S. Harrison Knudson is also known as Steele Knudson and Steele Harrison Knudson.</p>
 </article>"""
@@ -718,7 +728,10 @@ urls = ["/", "/semperism.html", "/library.html", "/about.html"] + [f"/{x['slug']
 with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
             + "".join(f"  <url><loc>{DOMAIN}{u}</loc>"
-                      + (f"<image:image><image:loc>{DOMAIN}/img/knudson-with-ronald-reagan.jpg</image:loc></image:image>" if u.endswith("about.html") else "")
+                      + (f"<image:image><image:loc>{DOMAIN}/img/knudson-with-ronald-reagan.jpg</image:loc></image:image>"
+                         f"<image:image><image:loc>{DOMAIN}/img/semperism-logo.png</image:loc></image:image>" if u.endswith("about.html") else "")
+                      + (f"<image:image><image:loc>{DOMAIN}/img/semper-virtus-medallion.webp</image:loc></image:image>"
+                         f"<image:image><image:loc>{DOMAIN}/img/semperism-logo.png</image:loc></image:image>" if u == "/" else "")
                       + "</url>\n" for u in urls) + "</urlset>\n")
 shutil.copy(os.path.join(ROOT, "README.md"), OUT)
 os.makedirs(os.path.join(OUT, "docs"), exist_ok=True)
