@@ -81,6 +81,7 @@ POSTS = [
 FULL_TEXT = {
     "forum-shopping-for-the-apocalypse": SUBSTACK + "/p/forum-shopping-for-the-apocalypse",
     "the-key-of-the-constitution": SUBSTACK + "/p/the-key-of-the-constitution",
+    "the-peoples-home-and-its-walls": SUBSTACK + "/p/the-peoples-home-and-its-walls",
 }
 HERO = "Constitutions fail less often by usurpation than by consecration."
 
@@ -88,6 +89,42 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-09", slug="the-peoples-home-and-its-walls", kind="Essay",
+        title="The People’s Home and Its Walls",
+        sub="Nordic welfare, the inherited estate, and the migration test",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.24957637",
+        blurb="Nordic socialism is not socialism. It is a democratic people that inherited a crown’s "
+              "estate and voted to share it with its own. Its real test is migration: whether the home "
+              "keeps its generosity by redrawing its walls.",
+        description="Why the Nordic welfare state is the generosity of kin, built on an estate the "
+                    "crowns left behind, and what Americans borrow when they cite Denmark.",
+        brief=[
+            ("Not socialism", [
+                "Denmark’s own prime minister said it at Harvard in 2015: Denmark is a market economy. "
+                "What the Nordics built is a welfare state on top of a market, voted by one people, "
+                "identified as a people for centuries, to share with its own.",
+            ]),
+            ("The people’s home", [
+                "The Swedish welfare state had a name before it had a budget: folkhemmet, the people’s "
+                "home. A household shares because its members belong to one another. Nordic generosity "
+                "is the generosity of kin. That is its strength, and its limit.",
+            ]),
+            ("The inherited estate", [
+                "The Nordic democracies did not build their public estate democratically. They inherited "
+                "a centralized state and its property from absolute monarchies, and even what their "
+                "parliaments later voted on was already the state’s. Norway claimed the seabed by royal "
+                "decree in 1963, years before the first well. The crown left more than a habit of "
+                "obedience. It left the estate.",
+            ]),
+            ("The migration test", [
+                "When strangers come to the door, the welfare state has not died. Denmark kept it whole "
+                "and narrowed who counts as family. America will not pass the test on Nordic terms: it "
+                "was never a people’s home but a compact among strangers. Generosity follows consent.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-07", slug="the-heretic-becomes-the-inquisitor", kind="Essay",
         title="The Heretic Becomes the Inquisitor",
