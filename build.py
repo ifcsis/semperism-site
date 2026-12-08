@@ -79,6 +79,7 @@ POSTS = [
 # and post URL here, run build.py, and publish. Its brief page and library card
 # then link to the full text instead of offering it by request.
 FULL_TEXT = {
+    "collaborative-client-centered-curriculum": DOMAIN + "/docs/collaborative-client-centered-curriculum-full.pdf",
     "forum-shopping-for-the-apocalypse": SUBSTACK + "/p/forum-shopping-for-the-apocalypse",
     "the-key-of-the-constitution": SUBSTACK + "/p/the-key-of-the-constitution",
     "the-peoples-home-and-its-walls": SUBSTACK + "/p/the-peoples-home-and-its-walls",
@@ -89,6 +90,43 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-10", slug="collaborative-client-centered-curriculum", kind="Proposal",
+        title="CCCC: Collaborative Client-Centered Curriculum",
+        sub="A proposal to higher education",
+        meta="Proposal · December 2026",
+        blurb="Universities teach students how to earn a good grade. They rarely teach students how to "
+              "serve a client. CCCC puts every student on both sides of the table, and gives each one a "
+              "verified record of real work.",
+        description="A cross-disciplinary practicum in which students serve one another as clients, "
+                    "creators, and collaborators, starting with a one-semester pilot.",
+        brief=[
+            ("A grade is not a client", [
+                "A grade comes from one professor who already understands the material. A client is a "
+                "real person with real needs, limited patience, and an honest opinion about whether the "
+                "work helped. Learning to serve that person decides careers, and most universities leave "
+                "it to chance.",
+            ]),
+            ("Both sides of the table", [
+                "In CCCC, students in different programs do real work for one another under faculty "
+                "supervision: portraits, websites, bios, brand packages. Every engagement starts with a "
+                "written brief and acceptance criteria. Every student serves a client and is a client, "
+                "and learns to listen, scope, deliver, take criticism, and say no politely.",
+            ]),
+            ("A credit, like Hollywood’s", [
+                "On a film set every credit is attributed and searchable. CCCC gives students the same "
+                "thing: a university-verified record of their role and work. Licensed work such as wills "
+                "goes only through supervised clinics, and the record is protected against traded or "
+                "retaliatory ratings.",
+            ]),
+            ("Start safe", [
+                "The first step is a one-semester pilot in two graduate courses with about 20 to 24 "
+                "students, private client evaluations, and four measures. Promoting the students "
+                "promotes the university, and the model grows only as the evidence supports it.",
+            ]),
+        ],
+        ask="The full proposal is available to read.",
+    ),
     dict(
         id="SE-09", slug="the-peoples-home-and-its-walls", kind="Essay",
         title="The People’s Home and Its Walls",
