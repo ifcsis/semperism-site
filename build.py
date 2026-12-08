@@ -83,6 +83,7 @@ FULL_TEXT = {
     "forum-shopping-for-the-apocalypse": SUBSTACK + "/p/forum-shopping-for-the-apocalypse",
     "the-key-of-the-constitution": SUBSTACK + "/p/the-key-of-the-constitution",
     "the-peoples-home-and-its-walls": SUBSTACK + "/p/the-peoples-home-and-its-walls",
+    "no-place": SUBSTACK + "/p/no-place-tyranny-conscience-and-the",
 }
 HERO = "Constitutions fail less often by usurpation than by consecration."
 
@@ -90,6 +91,43 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-11", slug="no-place", kind="Essay",
+        title="No Place",
+        sub="Tyranny, conscience, and the price of utopia",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.24985812",
+        blurb="Our enemy is not any people on earth. Our enemy is tyranny, wherever it rises and "
+              "whatever paradise it promises. A goal that can only be reached by tyranny is itself "
+              "tyrannical, because a paradise you cannot leave is a prison.",
+        description="Why the enemy is tyranny and not any nation, what a soldier may refuse, why rulers "
+                    "who claim to own conscience are nothing new, and what Thomas More learned too late.",
+        brief=[
+            ("The enemy is tyranny", [
+                "The Declaration of Independence did not indict the British people. It indicted a king. "
+                "We do not fight peoples; we resist the power that captures them. A government moves "
+                "toward tyranny when it makes dissent punishable and closes the lawful means of "
+                "challenging its demands, and that test applies to our own country too.",
+            ]),
+            ("What can a soldier refuse?", [
+                "What a tyrant’s conscript can refuse is nothing. Stalin’s orders branded surrender as "
+                "treason and posted units to stop retreat. After Yalta, British and American troops "
+                "forced Soviet prisoners home against their will. A republic can betray the conscript of "
+                "a tyrant. The American draftee, from Welsh to Muhammad Ali, at least had a court that "
+                "could review the answer.",
+            ]),
+            ("The capture of conscience", [
+                "Communist rulers bulldozed the churches, but they did not invent the idea that the "
+                "ruler owns his subjects’ conscience. The Peace of Augsburg let each prince choose his "
+                "subjects’ faith, and the Thirty Years’ War followed. The commissar inherited the claim.",
+            ]),
+            ("No place", [
+                "Thomas More coined utopia, “no place,” persecuted heretics, and then died for his own "
+                "conscience under Henry VIII. The inquisitor became the heretic. The freedom More "
+                "needed under Henry is the freedom we owe to people whose convictions we think are wrong.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-10", slug="collaborative-client-centered-curriculum", kind="Proposal",
         title="CCCC: Collaborative Client-Centered Curriculum",
