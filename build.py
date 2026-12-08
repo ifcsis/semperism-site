@@ -79,7 +79,7 @@ POSTS = [
 # and post URL here, run build.py, and publish. Its brief page and library card
 # then link to the full text instead of offering it by request.
 FULL_TEXT = {
-    "collaborative-client-centered-curriculum": DOMAIN + "/docs/collaborative-client-centered-curriculum-full.pdf",
+    "collaborative-client-centered-curriculum": SUBSTACK + "/p/cccc-collaborative-client-centered",
     "forum-shopping-for-the-apocalypse": SUBSTACK + "/p/forum-shopping-for-the-apocalypse",
     "the-key-of-the-constitution": SUBSTACK + "/p/the-key-of-the-constitution",
     "the-peoples-home-and-its-walls": SUBSTACK + "/p/the-peoples-home-and-its-walls",
@@ -125,7 +125,7 @@ ENTRIES = [
                 "promotes the university, and the model grows only as the evidence supports it.",
             ]),
         ],
-        ask="The full proposal is available to read.",
+        ask="The full proposal is published on Semper.",
     ),
     dict(
         id="SE-09", slug="the-peoples-home-and-its-walls", kind="Essay",
