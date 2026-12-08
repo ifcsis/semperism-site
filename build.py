@@ -94,7 +94,7 @@ ENTRIES = [
         id="SE-10", slug="collaborative-client-centered-curriculum", kind="Proposal",
         title="CCCC: Collaborative Client-Centered Curriculum",
         sub="A proposal to higher education",
-        meta="Proposal · December 2026",
+        meta="Proposal · December 2026 · DOI 10.5281/zenodo.24960689",
         blurb="Universities teach students how to earn a good grade. They rarely teach students how to "
               "serve a client. CCCC puts every student on both sides of the table, and gives each one a "
               "verified record of real work.",
@@ -125,7 +125,7 @@ ENTRIES = [
                 "promotes the university, and the model grows only as the evidence supports it.",
             ]),
         ],
-        ask="The full proposal is published on Semper.",
+        ask="The full proposal is published on Semper and archived on Zenodo.",
     ),
     dict(
         id="SE-09", slug="the-peoples-home-and-its-walls", kind="Essay",
