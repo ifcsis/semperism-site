@@ -88,6 +88,8 @@ FULL_TEXT = {
     "which-socialism": SUBSTACK + "/p/which-socialism-a-word-worth-defining",
     "american-blasphemies": SUBSTACK + "/p/american-blasphemies",
 }
+# The home page features this paper by slug (the intro line above it is written for it).
+FEATURED_SLUG = "help-your-neighbor-get-an-id"
 HERO = "Constitutions fail less often by usurpation than by consecration."
 
 # ---------------------------------------------------------------- library data
@@ -748,6 +750,7 @@ for f in ("favicon.svg", "favicon.ico", "favicon-48.png", "favicon-96.png", "fav
 shutil.copytree(os.path.join(ROOT, "img"), os.path.join(OUT, "img"))
 
 # Home
+FEATURED = next(x for x in ENTRIES if x["slug"] == FEATURED_SLUG)
 home = f"""<section class="hero wrap hero-emblem">
   <img class="emblem" src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="Semper Virtus medallion of Semperism, by S. Harrison Knudson (Steele Knudson). Virtue holds the spear at rest, its point breaking a chain; a child holds the book Lex Aeterna; a cracked crown lies at her feet.">
   <div>
@@ -763,11 +766,11 @@ home = f"""<section class="hero wrap hero-emblem">
   <h2 class="section-h">Featured</h2>
   <p>Rather than argue about states and voter ID, help someone get an ID. It is needed for far more than voting.</p>
   <div class="pubs">
-{card(ENTRIES[0])}
+{card(FEATURED)}
   </div>
   <h2 class="section-h">Recently added</h2>
   <div class="pubs">
-{chr(10).join(card(x) for x in ENTRIES[1:4])}
+{chr(10).join(card(x) for x in [x for x in ENTRIES if x is not FEATURED][:3])}
   </div>
   <p><a href="/library.html">All papers in the library &rarr;</a></p>
 </section>"""
