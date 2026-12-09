@@ -86,6 +86,7 @@ FULL_TEXT = {
     "no-place": SUBSTACK + "/p/no-place-tyranny-conscience-and-the",
     "help-your-neighbor-get-an-id": SUBSTACK + "/p/help-your-neighbor-get-an-id",
     "which-socialism": SUBSTACK + "/p/which-socialism-a-word-worth-defining",
+    "american-blasphemies": SUBSTACK + "/p/american-blasphemies",
 }
 HERO = "Constitutions fail less often by usurpation than by consecration."
 
@@ -93,6 +94,44 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-14", slug="american-blasphemies", kind="Essay",
+        title="American Blasphemies",
+        sub="Cancellation, civic blasphemy, and the word that meant vigilance",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.25018626 (all versions)",
+        blurb="Lead Belly told his listeners to stay woke: watch the accusation, the crowd that has "
+              "already decided, and the institution that takes a charge on trust. That warning now "
+              "meets cancellation, and a New Jersey bill that would define Islamophobia in law.",
+        description="On cancellation as excommunication without absolution, the original meaning of "
+                    "“stay woke,” and one safeguard New Jersey’s A1146 needs before it becomes law.",
+        brief=[
+            ("Stay woke", [
+                "At the end of his recording of “Scottsboro Boys,” Lead Belly warned listeners "
+                "to “stay woke, keep their eyes open.” Nine young Black men had been falsely "
+                "accused. When one accuser recanted in 1933, the jury convicted anyway, and Judge James "
+                "Horton set the verdict aside at the cost of his seat on the bench.",
+            ]),
+            ("A blasphemy custom", [
+                "America already has blasphemies: penalties for irreverence that the law cannot impose, "
+                "so the community imposes them instead. Accountability answers to evidence. A blasphemy "
+                "custom puts something beyond challenge and punishes the challenge itself. Cancellation "
+                "keeps the church’s public confession and deletes its forgiveness.",
+            ]),
+            ("The question for New Jersey", [
+                "A1146 creates no crime, but it tells officials to weigh a definition that joins "
+                "“hostility and fear of Islam” to aversion toward Muslims. The bill already "
+                "protects fair criticism of Muslim-majority countries. It draws no matching line for "
+                "criticism of the religion’s doctrine.",
+            ]),
+            ("What you and I can do", [
+                "Ask for the document before you repeat an accusation. Refuse to punish people for "
+                "standing near the accused. Correct a false charge where you spread it. Ask New "
+                "Jersey’s legislators for one sentence: criticism of a religion, standing alone, "
+                "is not enough to establish discriminatory motive.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-12", slug="help-your-neighbor-get-an-id", kind="Field guide",
         title="Help Your Neighbor Get an ID",
