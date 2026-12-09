@@ -84,6 +84,7 @@ FULL_TEXT = {
     "the-key-of-the-constitution": SUBSTACK + "/p/the-key-of-the-constitution",
     "the-peoples-home-and-its-walls": SUBSTACK + "/p/the-peoples-home-and-its-walls",
     "no-place": SUBSTACK + "/p/no-place-tyranny-conscience-and-the",
+    "help-your-neighbor-get-an-id": SUBSTACK + "/p/help-your-neighbor-get-an-id",
 }
 HERO = "Constitutions fail less often by usurpation than by consecration."
 
@@ -91,6 +92,42 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-12", slug="help-your-neighbor-get-an-id", kind="Field guide",
+        title="Help Your Neighbor Get an ID",
+        sub="Rather than argue about voter ID, help someone get an ID",
+        meta="Field guide · December 2026 · DOI 10.5281/zenodo.24990599",
+        blurb="An ID is needed for far more than voting: a job, a bank account, a lease, a flight. "
+              "The card is the easy part. The hard part is the paper behind it, and a neighbor with "
+              "a car, a printer and patience can close that gap.",
+        description="A practical guide to helping a neighbor get a government ID and the documents "
+                    "behind it, with guardrails for helpers and a directory of groups already doing the work.",
+        brief=[
+            ("Far more than voting", [
+                "A state ID opens ordinary life: starting a job, opening a bank account, renting an "
+                "apartment, applying for benefits, boarding a flight. People argue about what the law "
+                "should require at the polls. Few want a neighbor locked out of a job or a bank account "
+                "because a piece of paper was lost in a move or a fire.",
+            ]),
+            ("The card is the easy part", [
+                "Many states already waive the ID fee for some residents. What stops people is the chain "
+                "behind the card: a certified birth certificate, a Social Security card, proof of address, "
+                "records linking a changed name, and more than one trip. Sometimes the office that issues "
+                "one document asks for another the person is also missing.",
+            ]),
+            ("What you and I can do", [
+                "Ask what the ID is for and by when. Check what the job, bank or agency accepts before "
+                "paying for anything. Cover a fee, give a ride, host a table where people already come, "
+                "and connect a neighbor with an approved provider. Work through a pantry, shelter or "
+                "congregation, let the neighbor keep their own papers, and hand hard cases to legal aid.",
+            ]),
+            ("Start this week", [
+                "Call a pantry, shelter or congregation you know. Ask whether they already help people "
+                "replace IDs, and what would help most. Then offer one thing you can follow through on.",
+            ]),
+        ],
+        ask="The full guide, with its directory of groups doing the work, is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-11", slug="no-place", kind="Essay",
         title="No Place",
@@ -644,9 +681,16 @@ home = f"""<section class="hero wrap hero-emblem">
   </div>
 </section>
 <section class="wrap">
+  <h2 class="section-h">Welcome</h2>
+  <p>This library holds my work on the Constitution, conscience and the temptation of power. Starting with <a href="/help-your-neighbor-get-an-id.html"><em>Help Your Neighbor Get an ID</em></a>, every paper I publish includes a section called <strong>What you and I can do</strong>: practical steps any reader can take to help solve the problem the paper names. Describing a problem is not enough. Each paper should leave you with something to do the day you finish reading it.</p>
+  <h2 class="section-h">Featured</h2>
+  <p>Rather than argue about states and voter ID, help someone get an ID. It is needed for far more than voting.</p>
+  <div class="pubs">
+{card(ENTRIES[0])}
+  </div>
   <h2 class="section-h">Recently added</h2>
   <div class="pubs">
-{chr(10).join(card(x) for x in ENTRIES[:3])}
+{chr(10).join(card(x) for x in ENTRIES[1:4])}
   </div>
   <p><a href="/library.html">All papers in the library &rarr;</a></p>
 </section>"""
