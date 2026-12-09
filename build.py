@@ -85,6 +85,7 @@ FULL_TEXT = {
     "the-peoples-home-and-its-walls": SUBSTACK + "/p/the-peoples-home-and-its-walls",
     "no-place": SUBSTACK + "/p/no-place-tyranny-conscience-and-the",
     "help-your-neighbor-get-an-id": SUBSTACK + "/p/help-your-neighbor-get-an-id",
+    "which-socialism": SUBSTACK + "/p/which-socialism-a-word-worth-defining",
 }
 HERO = "Constitutions fail less often by usurpation than by consecration."
 
@@ -127,6 +128,43 @@ ENTRIES = [
             ]),
         ],
         ask="The full guide, with its directory of groups doing the work, is published on Semper and archived on Zenodo.",
+    ),
+    dict(
+        id="SE-13", slug="which-socialism", kind="Essay",
+        title="Which Socialism?",
+        sub="A word worth defining",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.25018711",
+        blurb="One word now names both Denmark and the Soviet Union. Before anyone argues for "
+              "socialism or against it, they owe their neighbors an answer to a plainer question: "
+              "who can tell you no, and what happens when they do?",
+        description="Where the word socialism came from, how it split, who borrowed it, who means what "
+                    "by it in America today, and five questions anyone who uses it should answer.",
+        brief=[
+            ("A word with no agreed meaning", [
+                "A record 43 percent of Americans now view socialism positively, yet the two parties do "
+                "not even point at the same things: Democrats are more likely to call the fire department "
+                "socialism, Republicans rent control. A word used this way stops carrying meaning and "
+                "starts carrying a team.",
+            ]),
+            ("Born broad, then borrowed", [
+                "The word began in 1827 with Robert Owen’s cooperatives. It split into reformers who "
+                "accept losing elections and revolutionaries who built one-party states. Mussolini, the "
+                "Nazis, the Ba’ath Party and the “Democratic” People’s Republic of Korea wore it, or "
+                "wore “democratic,” as camouflage. The name a government gives itself is a claim; its "
+                "conduct is the evidence.",
+            ]),
+            ("Two questions, not one word", [
+                "The economic question asks who owns productive assets. The power question asks what "
+                "binds the people who govern. Denmark taxes heavily and owns little, and its power is "
+                "bound. Every regime that borrowed the name failed the second test, whatever it owned.",
+            ]),
+            ("What you and I can do", [
+                "Ask “which one?” whenever the word is used. Put five questions to anyone who claims it, "
+                "and to any movement: violence, constitutional change, religion, property, dissent. Hold "
+                "critics who throw the word to the same standard, and defend the dissenter, whoever he is.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
     ),
     dict(
         id="SE-11", slug="no-place", kind="Essay",
