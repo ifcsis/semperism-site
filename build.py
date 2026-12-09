@@ -96,7 +96,7 @@ ENTRIES = [
         id="SE-12", slug="help-your-neighbor-get-an-id", kind="Field guide",
         title="Help Your Neighbor Get an ID",
         sub="Rather than argue about voter ID, help someone get an ID",
-        meta="Field guide · December 2026 · DOI 10.5281/zenodo.24990599",
+        meta="Field guide · December 2026 · DOI 10.5281/zenodo.24990598 (all versions)",
         blurb="An ID is needed for far more than voting: a job, a bank account, a lease, a flight. "
               "The card is the easy part. The hard part is the paper behind it, and a neighbor with "
               "a car, a printer and patience can close that gap.",
