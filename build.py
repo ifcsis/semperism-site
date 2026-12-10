@@ -87,6 +87,7 @@ FULL_TEXT = {
     "help-your-neighbor-get-an-id": SUBSTACK + "/p/help-your-neighbor-get-an-id",
     "which-socialism": SUBSTACK + "/p/which-socialism-a-word-worth-defining",
     "american-blasphemies": SUBSTACK + "/p/american-blasphemies",
+    "equitably": SUBSTACK + "/p/equitably-what-equity-means-and-what",
 }
 # The home page features this paper by slug (the intro line above it is written for it).
 FEATURED_SLUG = "help-your-neighbor-get-an-id"
@@ -96,6 +97,45 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-15", slug="equitably", kind="Essay",
+        title="Equitably",
+        sub="What equity means and what it doesn’t",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.25060089",
+        blurb="Equity once named a court of conscience whose every remedy had a party, a ground and a "
+              "limit. The word has been captured as doctrine and swept away as a label. The cure for a "
+              "twisted word is not to bury it. It is to straighten it.",
+        description="Where the word equity came from, from Aristotle to the Court of Chancery, the maxims "
+                    "that kept it honest, how modern usage dropped them, and the questions any decision "
+                    "made in equity’s name should answer.",
+        brief=[
+            ("A word worth getting back", [
+                "Ask a homeowner what his equity is, and he will tell you: what the house is worth, minus "
+                "what he still owes. That meaning came from a court of conscience, the English Chancery, "
+                "which let a borrower redeem his land after a missed payment. Equity meant fairness where "
+                "the law fell short, one case at a time.",
+            ]),
+            ("The maxims are the test", [
+                "Every remedy the Chancellor gave ran against a particular party, rested on a recognized "
+                "wrong and was measured by it. Chancery bound itself with maxims, and one of them was "
+                "“equality is equity.” Different treatment called for a relevant difference the "
+                "decision-maker could explain.",
+            ]),
+            ("Captured, then swept away", [
+                "Modern usage moved equity from the case to the group and from remedy to outcome, keeping "
+                "the court’s authority and dropping its discipline. The reaction made the same mistake in "
+                "reverse, ending programs by their label instead of judging each one. A wrong the whole "
+                "community built belongs to its lawmakers, openly, under a statute anyone can challenge.",
+            ]),
+            ("What you and I can do", [
+                "Learn the history, and teach it. When you hear the word, from any side, ask the "
+                "Chancellor’s questions: Who decided? Under what authority? On what evidence? How can "
+                "the decision be challenged? Refuse both capture and erasure. The companion essay, "
+                "Test the Standard, asks what any gate a person must pass actually measures.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-14", slug="american-blasphemies", kind="Essay",
         title="American Blasphemies",
