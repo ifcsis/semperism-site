@@ -88,6 +88,7 @@ FULL_TEXT = {
     "which-socialism": SUBSTACK + "/p/which-socialism-a-word-worth-defining",
     "american-blasphemies": SUBSTACK + "/p/american-blasphemies",
     "equitably": SUBSTACK + "/p/equitably-what-equity-means-and-what",
+    "test-the-standard": SUBSTACK + "/p/test-the-standard",
 }
 # The home page features this paper by slug (the intro line above it is written for it).
 FEATURED_SLUG = "help-your-neighbor-get-an-id"
@@ -97,6 +98,45 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-16", slug="test-the-standard", kind="Essay",
+        title="Test the Standard",
+        sub="Diversity, inclusion, and the gates we set",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.25073756",
+        blurb="Diversity and inclusion are good aims; the risk is in the means. Fairness is a rule worth "
+              "having, applied to every person the same way. Test the standard, not the outcome, and "
+              "make the institution that sets a gate show what it measures.",
+        description="A diversity statement and a diploma requirement answer to the same question: what "
+                    "does this gate measure, and why should it decide who gets through? A land-use test, "
+                    "carried over to hiring, licensing and admissions.",
+        brief=[
+            ("The wrong exam", [
+                "Berkeley’s 2018–19 life-sciences search screened 893 qualified applicants on diversity "
+                "statements alone and advanced 214 before anyone weighed their research. In 1971, Duke "
+                "Power required a diploma that the men already doing those jobs had never needed. People of opposite politics "
+                "defend those two gates. Both answer to the same question, and we have stopped asking it.",
+            ]),
+            ("What fairness is", [
+                "Fairness is not a result. It is a rule worth having, applied to every person the same way. "
+                "A gate can fail either part: the Jim Crow literacy test failed both. Measuring a gap is "
+                "legitimate; allocating a seat by group is the line. A gate is not an investment, and need "
+                "belongs to the scholarship, not to the surgeon’s license.",
+            ]),
+            ("The missing tool", [
+                "Land-use law asks whether a permit condition bears an essential nexus to its purpose "
+                "(Nollan) and is roughly proportional to the impact (Dolan). Carried over as a method, not "
+                "a holding: does this hurdle separate those who can do the work from those who cannot, and "
+                "would a narrower gate do the same job? The test reaches legacy preferences too.",
+            ]),
+            ("What you and I can do", [
+                "Take one gate you control and write down what it measures. Accept equivalent evidence, "
+                "publish the criteria, and give people a way to challenge a mistake. Treat a drop-off as a "
+                "smoke alarm, not a verdict: fix a bad rule for everyone, and never rig the roster. The "
+                "companion essay, Equitably, asks who has the authority to act.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-15", slug="equitably", kind="Essay",
         title="Equitably",
