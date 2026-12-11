@@ -89,6 +89,7 @@ FULL_TEXT = {
     "american-blasphemies": SUBSTACK + "/p/american-blasphemies",
     "equitably": SUBSTACK + "/p/equitably-what-equity-means-and-what",
     "test-the-standard": SUBSTACK + "/p/test-the-standard",
+    "swap-the-word": SUBSTACK + "/p/swap-the-word",
 }
 # The home page features this paper by slug (the intro line above it is written for it).
 FEATURED_SLUG = "help-your-neighbor-get-an-id"
@@ -98,6 +99,44 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-18", slug="swap-the-word", kind="Essay",
+        title="Swap the Word",
+        sub="The faith-neutrality test for New Jersey’s religion bills",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.25108087",
+        blurb="Cross out the name of the faith a bill protects and write in another. If the bill still "
+              "reads as law a free people could live under, it may be neutral. If it breaks, it was "
+              "written for one group alone. New Jersey’s Islamophobia and antisemitism bills both break.",
+        description="Madison’s principle as a working test for legislators: hold the facts constant, change "
+                    "only the religion, and ask whether the law tells officials to judge motive differently.",
+        brief=[
+            ("Madison’s test", [
+                "In 1785 Madison answered Virginia’s tax for teachers of the Christian religion: the "
+                "religion of every man must be left to the conviction and conscience of every man. "
+                "Hold the facts constant and change only the religion, or perceived religion, of the "
+                "person affected. If the law tells officials to judge motive differently, it has picked a winner.",
+            ]),
+            ("Two bills, one structure", [
+                "A1146 defines Islamophobia; S780 adopts the IHRA definition of antisemitism. Each tells "
+                "officials to weigh a definition written for one group when they judge motive. Examples "
+                "aimed at people, such as collective blame and dual-loyalty smears, survive the swap and "
+                "belong in a rule for everyone. Examples reaching views about a religion, a culture or a "
+                "political question do not.",
+            ]),
+            ("Belief versus conduct", [
+                "Speech can be evidence of motive (Wisconsin v. Mitchell), and the bills do not change the "
+                "burden of proof. The risk is uneven attention: a statutory list of protected opinions, "
+                "for one faith, weighed with no required connection to the act. New Jersey’s Law Against "
+                "Discrimination already protects every creed, ancestry and national origin, actual or perceived.",
+            ]),
+            ("What you and I can do", [
+                "Run the test on any bill that protects a faith. Ask the committees for one standard covering "
+                "every creed, with a relevance requirement for weighing opinions as evidence. Fund help that "
+                "follows documented threats for any community. Hold your own side to the same test.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-16", slug="test-the-standard", kind="Essay",
         title="Test the Standard",
