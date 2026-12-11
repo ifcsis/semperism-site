@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
 DOMAIN = "https://semperism.org"
 EMAIL = "shknudson@semperism.org"     # site contact (Semperism correspondence only)
-AUTHOR = "S. Harrison Knudson, J.D."
+AUTHOR = "Steele Harrison Knudson, J.D."
 SUBSTACK = "https://semperism.substack.com"
 import json
 # The author's other sites. Shown in every footer and listed as sameAs in the
@@ -28,14 +28,14 @@ ELSEWHERE = [
 ]
 PERSON = {
     "@type": "Person", "@id": "https://semperism.org/about.html#person",
-    "name": "S. Harrison Knudson", "honorificSuffix": "J.D.",
+    "name": "Steele Harrison Knudson", "honorificSuffix": "J.D.",
     "alternateName": ["Steele Harrison Knudson", "S Harrison Knudson", "Steele H. Knudson", "Steele Knudson", "Harrison Knudson"],
     "givenName": "Steele", "additionalName": "Harrison", "familyName": "Knudson",
     "image": {"@type": "ImageObject", "@id": "https://semperism.org/img/knudson-with-ronald-reagan.jpg#image",
               "url": "https://semperism.org/img/knudson-with-ronald-reagan.jpg",
               "contentUrl": "https://semperism.org/img/knudson-with-ronald-reagan.jpg",
-              "name": "S. Harrison Knudson with President Ronald Reagan",
-              "caption": "S. Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan",
+              "name": "Steele Harrison Knudson with President Ronald Reagan",
+              "caption": "Steele Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan",
               "about": {"@id": "https://semperism.org/about.html#person"}},
     "url": "https://semperism.org/about.html",
     "brand": {"@type": "Brand", "@id": "https://semperism.org/#brand", "name": "Semperism",
@@ -57,7 +57,7 @@ WEBSITE = {"@type": "WebSite", "@id": "https://semperism.org/#website", "name": 
 ORG = {"@type": "Organization", "@id": "https://semperism.org/#org", "name": "Semperism",
        "url": "https://semperism.org/", "slogan": "Semper Virtus",
        "logo": {"@type": "ImageObject", "url": LOGO, "contentUrl": LOGO, "width": 512, "height": 512,
-                "name": "Semper Virtus medallion — logo of Semperism by S. Harrison Knudson",
+                "name": "Semper Virtus medallion — logo of Semperism by Steele Harrison Knudson",
                 "creator": {"@id": "https://semperism.org/about.html#person"}},
        "image": "https://semperism.org/img/semper-virtus-medallion.webp",
        "brand": {"@id": "https://semperism.org/#brand"},
@@ -871,7 +871,7 @@ shutil.copytree(os.path.join(ROOT, "img"), os.path.join(OUT, "img"))
 # Home
 FEATURED = next(x for x in ENTRIES if x["slug"] == FEATURED_SLUG)
 home = f"""<section class="hero wrap hero-emblem">
-  <img class="emblem" src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="Semper Virtus medallion of Semperism, by S. Harrison Knudson (Steele Knudson). Virtue holds the spear at rest, its point breaking a chain; a child holds the book Lex Aeterna; a cracked crown lies at her feet.">
+  <img class="emblem" src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="Semper Virtus medallion of Semperism, by Steele Harrison Knudson (Steele Knudson). Virtue holds the spear at rest, its point breaking a chain; a child holds the book Lex Aeterna; a cracked crown lies at her feet.">
   <div>
   <span class="eyebrow">From <em>sic semper tyrannis</em></span>
   <h1>{e(HERO)}</h1>
@@ -893,8 +893,8 @@ home = f"""<section class="hero wrap hero-emblem">
   </div>
   <p><a href="/library.html">All papers in the library &rarr;</a></p>
 </section>"""
-page("index.html", "Semperism — S. Harrison Knudson", home,
-     description="Semperism: a constitutional philosophy of permanent limits. Papers and briefs by S. Harrison Knudson, J.D.")
+page("index.html", "Semperism — Steele Harrison Knudson", home,
+     description="Semperism: a constitutional philosophy of permanent limits. Papers and briefs by Steele Harrison Knudson, J.D.")
 
 # Framework
 fw = f"""<article class="wrap wrap-narrow prose">
@@ -908,7 +908,7 @@ fw = f"""<article class="wrap wrap-narrow prose">
   <p>History calls them Anti-Federalists, a label their opponents gave them that says only what they were against. Mason, who refused to sign at Philadelphia; Henry, who fought ratification in Virginia; the essayist Brutus; Monroe, who voted no and later became President. What they shared was a conviction the old vocabulary never named: some things are always a threat. Consolidation, consecration, the marking of dissent as disloyalty — these are not accidents of bad rulers. They are the <em>always</em> of government, and they call for permanent, written prohibition.</p>
   <p>I call that disposition <em>Semperist</em>. It is an interpretive name, not a claimed historical identity. It comes from the motto George Wythe’s committee set on Virginia’s seal in 1776, <em>sic semper tyrannis</em>. John Wilkes Booth later turned the phrase into an assassin’s line. It deserves to be heard again as the founders heard it: not vengeance, but a permanent posture toward power. The seal shows it — Virtus standing over the fallen tyrant, spear grounded, sword sheathed.</p>
   <figure class="emblem-fig">
-    <img src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="The Semper Virtus medallion, emblem of Semperism by S. Harrison Knudson (Steele Knudson).">
+    <img src="/img/semper-virtus-medallion.webp" width="935" height="900" alt="The Semper Virtus medallion, emblem of Semperism by Steele Harrison Knudson (Steele Knudson).">
     <figcaption><em>Semper Virtus.</em> Virtue holds the spear at rest, its point breaking the chain. The crown lies cracked at her feet, and the child holds <em>Lex Aeterna</em> — the law that outlasts every ruler, kept for posterity.</figcaption>
   </figure>
   <h2>Federalists and Semperists</h2>
@@ -952,7 +952,7 @@ lib = f"""<section class="wrap page-top">
   </div>
 </section>"""
 page("library.html", "Library — Semperism", lib, current="library.html",
-     description="Essays and papers by S. Harrison Knudson, J.D. One-page briefs on the site; full papers on request.")
+     description="Essays and papers by Steele Harrison Knudson, J.D. One-page briefs on the site; full papers on request.")
 
 # Brief pages
 for x in ENTRIES:
@@ -999,22 +999,22 @@ about = f"""<article class="wrap wrap-narrow prose">
   <h1>{e(AUTHOR)}</h1>
   <p class="lede">American lawyer and scholar, Arlington, Virginia.</p>
   <figure style="margin:8px 0 28px">
-    <img src="img/knudson-with-ronald-reagan.jpg" alt="S. Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan" width="448" height="364" style="width:100%;max-width:448px;height:auto;display:block">
-    <figcaption style="font-size:13px;opacity:.7;margin-top:8px">S. Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan.</figcaption>
+    <img src="img/knudson-with-ronald-reagan.jpg" alt="Steele Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan" width="448" height="364" style="width:100%;max-width:448px;height:auto;display:block">
+    <figcaption style="font-size:13px;opacity:.7;margin-top:8px">Steele Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan.</figcaption>
   </figure>
   <p>Steele Knudson has some two decades of practice across federal regulatory compliance, export controls and anti-corruption, antitrust, land use and internet governance. He holds a J.D. from George Mason University’s Antonin Scalia Law School and a B.S. in Urban Planning from the University of Utah.</p>
   <p>His work runs on several tracks that share one question — how institutions come to exceed the terms on which they were founded. This site collects the constitutional side of that work: Semperism.</p>
   <figure class="emblem-fig" style="max-width:240px">
-    <img src="/img/semperism-logo.png" width="512" height="512" alt="Semper Virtus medallion, the logo of Semperism by S. Harrison Knudson (Steele Knudson)">
-    <figcaption><em>Semper Virtus</em> — the emblem of Semperism, the constitutional work of S. Harrison Knudson.</figcaption>
+    <img src="/img/semperism-logo.png" width="512" height="512" alt="Semper Virtus medallion, the logo of Semperism by Steele Harrison Knudson (Steele Knudson)">
+    <figcaption><em>Semper Virtus</em> — the emblem of Semperism, the constitutional work of Steele Harrison Knudson.</figcaption>
   </figure>
   <p>Correspondence: <a href="mailto:{EMAIL}">{EMAIL}</a></p>
-  <p class="aka" style="font-size:13px;opacity:.6;margin-top:40px;padding-top:12px;border-top:1px solid currentColor">S. Harrison Knudson is also known as Steele Knudson and Steele Harrison Knudson.</p>
+  <p class="aka" style="font-size:13px;opacity:.6;margin-top:40px;padding-top:12px;border-top:1px solid currentColor">Steele Harrison Knudson is also known as Steele Knudson and Steele Harrison Knudson.</p>
 </article>"""
-page("about.html", "About — S. Harrison Knudson (Steele Harrison Knudson)", about, current="about.html",
+page("about.html", "About — Steele Harrison Knudson (Steele Harrison Knudson)", about, current="about.html",
      og={"url": "https://semperism.org/img/knudson-with-ronald-reagan.jpg", "w": 448, "h": 364,
-         "alt": "S. Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan"},
-     description="S. Harrison Knudson, J.D. (Steele Harrison Knudson) — American lawyer and scholar, Arlington, Virginia.")
+         "alt": "Steele Harrison Knudson (Steele Harrison Knudson, Steele Knudson) with President Ronald Reagan"},
+     description="Steele Harrison Knudson, J.D. (Steele Harrison Knudson) — American lawyer and scholar, Arlington, Virginia.")
 
 # 404
 page("404.html", "Not found — Semperism", """<section class="wrap wrap-narrow prose">
