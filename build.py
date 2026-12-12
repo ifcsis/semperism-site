@@ -90,6 +90,7 @@ FULL_TEXT = {
     "equitably": SUBSTACK + "/p/equitably-what-equity-means-and-what",
     "test-the-standard": SUBSTACK + "/p/test-the-standard",
     "swap-the-word": SUBSTACK + "/p/swap-the-word",
+    "the-five-wise-monkeys": SUBSTACK + "/p/the-five-wise-monkeys",
 }
 # The home page features this paper by slug (the intro line above it is written for it).
 FEATURED_SLUG = "help-your-neighbor-get-an-id"
@@ -99,6 +100,43 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-19", slug="the-five-wise-monkeys", kind="Working paper",
+        title="The Five Wise Monkeys",
+        sub="A Theory of Cultivated Ignorance and the Fifth Monkey’s Fist",
+        meta="Working paper · December 2026 · DOI 10.5281/zenodo.25108578",
+        blurb="The three wise monkeys are missing two. Add one for each of the five senses: the monk "
+              "who will not take evil in, the lawyer who holds his nose and wades through it, and the "
+              "fighter who punches it. The other four senses never give the fifth monkey the right to his fist.",
+        description="The Fifth Monkey Theory: the five senses as a progression from cultivated ignorance to "
+                    "the fist; perception is not authority, and evil punches back hard.",
+        brief=[
+            ("Five senses, five monkeys", [
+                "See no evil, hear no evil, speak no evil: three monkeys, three senses. Add smell and touch. "
+                "The first three are monks; they refuse to take evil in. The fourth holds his nose and keeps "
+                "working: he is the lawyer. The fifth makes a fist: he is the fighter, the avenger, the man "
+                "who has already decided. Five monkeys, three stages, from cultivated ignorance to the fist.",
+            ]),
+            ("Perception is not authority", [
+                "Force taken up without perception is aggression, however righteous it feels. Force taken up "
+                "with perception but without the right to strike is the same fault turned inward: eyes open "
+                "to the evil and shut to oneself. The man who knows the blow is not his and throws it anyway "
+                "is a fifth monkey by deliberate disregard. The old name for the fault is ignorantia affectata; "
+                "the law’s is willful blindness.",
+            ]),
+            ("The fifth monkey’s law", [
+                "Evil punches back hard, harder than any monkey. The paper traces the law through policing, "
+                "war, public advocacy, cancel culture and fiction, where Hollywood sells the vengeance tale "
+                "as heroism, and answers ten objections, including the man who knows everything.",
+            ]),
+            ("What you and I can do", [
+                "See, hear, speak, smell, and touch last. Read the source, hear the accused, ask before "
+                "asserting, apply the smell test in both directions, and before acting answer eight questions, "
+                "among them: is this blow mine to give, is force necessary, and does it fit the wrong?",
+            ]),
+        ],
+        ask="The full paper is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-18", slug="swap-the-word", kind="Essay",
         title="Swap the Word",
@@ -959,7 +997,7 @@ for x in ENTRIES:
     url = f"{DOMAIN}/{x['slug']}.html"
     year = "2026"
     headx = (f'<meta name="citation_title" content="{e(x["title"])}">\n'
-             f'<meta name="citation_author" content="Knudson, S. Harrison">\n'
+             f'<meta name="citation_author" content="Knudson, Steele Harrison">\n'
              f'<meta name="citation_author_orcid" content="https://orcid.org/0009-0004-3600-4115">\n'
              f'<meta name="citation_publication_date" content="{year}">\n'
              f'<meta name="citation_public_url" content="{url}">\n'
@@ -972,7 +1010,7 @@ for x in ENTRIES:
                    "isPartOf": {"@type": "WebSite", "name": "Semperism", "url": DOMAIN + "/"}}))
     secs = "\n".join(f"  <h2>{e(h)}</h2>\n" + "\n".join(f"  <p>{e(p)}</p>" for p in ps) for h, ps in x["brief"])
     sep = " " if x["title"][-1] in "?!" else ": "
-    cite = f"Knudson, S. Harrison. “{x['title']}{sep}{x['sub']}.” {x['kind']}, {year}. {url}"
+    cite = f"Knudson, Steele Harrison. “{x['title']}{sep}{x['sub']}.” {x['kind']}, {year}. {url}"
     body = f"""<article class="wrap wrap-narrow paper">
   <p class="paper-back"><a href="/library.html">&larr; Library</a></p>
   <span class="eyebrow">{x['id']} &middot; {e(x['kind'])}</span>
