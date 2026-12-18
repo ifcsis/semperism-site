@@ -41,7 +41,7 @@ PERSON = {
     "brand": {"@type": "Brand", "@id": "https://semperism.org/#brand", "name": "Semperism",
               "logo": "https://semperism.org/img/semperism-logo.png"},
     "affiliation": {"@id": "https://semperism.org/#org"},
-    "jobTitle": "Attorney and independent scholar",
+    "jobTitle": "American lawyer and scholar",
     "alumniOf": [{"@type": "CollegeOrUniversity", "name": "George Mason University Antonin Scalia Law School"},
                  {"@type": "CollegeOrUniversity", "name": "University of Utah"}],
     "sameAs": ["https://orcid.org/0009-0004-3600-4115", "https://ifcsis.org/director.html", "https://superelements.com/",
