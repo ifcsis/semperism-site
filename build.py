@@ -91,6 +91,7 @@ FULL_TEXT = {
     "test-the-standard": SUBSTACK + "/p/test-the-standard",
     "swap-the-word": SUBSTACK + "/p/swap-the-word",
     "the-five-wise-monkeys": SUBSTACK + "/p/the-five-wise-monkeys",
+    "obligation-not-devotion": SUBSTACK + "/p/obligation-not-devotion",
 }
 # The home page features this paper by slug (the intro line above it is written for it).
 FEATURED_SLUG = "help-your-neighbor-get-an-id"
@@ -100,6 +101,52 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-20", slug="obligation-not-devotion", kind="Essay",
+        title="Obligation, Not Devotion",
+        sub="The oath, the Pledge, and the councilman who sat",
+        meta="Essay · December 2026 · DOI 10.5281/zenodo.25385418",
+        doi="10.5281/zenodo.25385418", date="2026-12-18",
+        seo_title="Obligation, Not Devotion: Burbank, the Pledge of Allegiance and Councilmember Nolan Southerland — Semperism",
+        keywords=["Nolan Southerland", "Burbank City Council", "Burbank Pledge of Allegiance", "Pledge of Allegiance",
+                  "oath of office", "civil religion", "religious test clause", "West Virginia v. Barnette",
+                  "Bond v. Floyd", "Torcaso v. Watkins", "California Constitution Article XX", "Semperism"],
+        about=[{"@type": "Person", "name": "Nolan Southerland", "jobTitle": "Burbank City Councilmember"},
+               {"@type": "Thing", "name": "Pledge of Allegiance"},
+               {"@type": "Place", "name": "Burbank, California"}],
+        blurb="A Burbank councilman stayed seated for the Pledge, and the country read a skipped ritual "
+              "as proof of a disloyal heart. The Constitution asks officers for one allegiance, an oath "
+              "to the documents, and forbids the law to ask for more.",
+        description="Burbank Councilmember Nolan Southerland stayed seated for the Pledge of Allegiance. "
+                    "On the oath of office and the Pledge: why a voluntary ritual is weak evidence of loyalty, "
+                    "and why the law may never make it a qualification for office.",
+        brief=[
+            ("A man in a chair", [
+                "On December 15, 2026, Burbank Councilmember Nolan Southerland stayed seated during the "
+                "Pledge of Allegiance, in solidarity, he said, with people still denied the liberty and "
+                "justice it promises. No law was broken. Barnette settled that in 1943. Yet at its sharpest "
+                "the reaction read a skipped ritual as proof of a disloyal heart.",
+            ]),
+            ("The oath we actually owe", [
+                "Every officer swears allegiance to a constitution, not a flag. California’s oath binds "
+                "officers to both constitutions and bars any further oath or test as a qualification for "
+                "office. Torcaso and Bond v. Floyd hold the same line: the law fixes what may be required "
+                "of an officer, and a recitation of the Pledge is not on the list.",
+            ]),
+            ("Evidence, not a test", [
+                "Voters may read a gesture as evidence of character; the government may never make it a "
+                "qualification. Criticism is self-government. The trouble starts when a voluntary "
+                "expression is treated as proof that an obligation is being kept: the symbol put in the "
+                "place of the thing.",
+            ]),
+            ("What you and I can do", [
+                "Ask your council to read aloud the oath its members already swore, and defend any member "
+                "who declines. If the Pledge stays, add the Preamble beside it. Criticize the one who sits, "
+                "but do not shun him. Ask candidates what they swore, and judge them by their votes.",
+            ]),
+        ],
+        ask="The full essay is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-19", slug="the-five-wise-monkeys", kind="Working paper",
         title="The Five Wise Monkeys",
@@ -1001,11 +1048,16 @@ for x in ENTRIES:
              f'<meta name="citation_author_orcid" content="https://orcid.org/0009-0004-3600-4115">\n'
              f'<meta name="citation_publication_date" content="{year}">\n'
              f'<meta name="citation_public_url" content="{url}">\n'
+             + (f'<meta name="citation_doi" content="{e(x["doi"])}">\n' if x.get("doi") else "")
+             + (f'<meta name="keywords" content="{e(", ".join(x["keywords"]))}">\n' if x.get("keywords") else "")
              + ld({"@type": "ScholarlyArticle", "headline": x["title"],
                    "alternativeHeadline": x.get("sub", ""), "description": x["description"],
                    "author": {"@id": PERSON["@id"], "@type": "Person", "name": PERSON["name"],
                               "url": PERSON["url"]},
-                   "datePublished": str(year), "url": url, "inLanguage": "en",
+                   "datePublished": x.get("date", str(year)), "url": url, "inLanguage": "en",
+                   **({"keywords": ", ".join(x["keywords"])} if x.get("keywords") else {}),
+                   **({"about": x["about"]} if x.get("about") else {}),
+                   **({"identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": x["doi"]}} if x.get("doi") else {}),
                    **({"sameAs": FULL_TEXT[x["slug"]]} if x["slug"] in FULL_TEXT else {}),
                    "isPartOf": {"@type": "WebSite", "name": "Semperism", "url": DOMAIN + "/"}}))
     secs = "\n".join(f"  <h2>{e(h)}</h2>\n" + "\n".join(f"  <p>{e(p)}</p>" for p in ps) for h, ps in x["brief"])
@@ -1028,7 +1080,7 @@ for x in ENTRIES:
   <h3>Cite this brief</h3>
   <p class="cite">{e(cite)}</p>
 </article>"""
-    page(f"{x['slug']}.html", f"{x['title']} — Semperism", body, current="library.html",
+    page(f"{x['slug']}.html", x.get("seo_title", f"{x['title']} — Semperism"), body, current="library.html",
          description=x["description"], head_extra=headx)
 
 # About
