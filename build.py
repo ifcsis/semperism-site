@@ -79,6 +79,7 @@ POSTS = [
 # and post URL here, run build.py, and publish. Its brief page and library card
 # then link to the full text instead of offering it by request.
 FULL_TEXT = {
+    "stercoral-epistemology": SUBSTACK + "/p/stercoral-epistemology",
     "collaborative-client-centered-curriculum": SUBSTACK + "/p/cccc-collaborative-client-centered",
     "forum-shopping-for-the-apocalypse": SUBSTACK + "/p/forum-shopping-for-the-apocalypse",
     "the-key-of-the-constitution": SUBSTACK + "/p/the-key-of-the-constitution",
@@ -101,6 +102,44 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # kind: "Essay", "Working paper", "Outline" ...   status line shows under title.
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
+    dict(
+        id="SE-21", slug="stercoral-epistemology", kind="Working paper",
+        title="Stercoral Epistemology",
+        sub="On the Production, Distribution, and Professional Management of Equine Excrement",
+        meta="Working paper · December 2026 · DOI 10.5281/zenodo.25612113",
+        doi="10.5281/zenodo.25612113", date="2026-12-24",
+        keywords=["satire", "stercoral epistemology", "epistemological inbreeding", "legal profession",
+                  "institutional authority", "candor to the tribunal", "Semperism"],
+        blurb="A satire about evidence. An unsupported claim goes into a pleading, a report and a ruling, and "
+              "comes out with a pedigree. The pedigree of the horse does not alter the nature of the deposit.",
+        description="A satirical working paper on how unsupported assertions acquire a pedigree in law and "
+                    "public life, and how to trace the deposit back to the horse.",
+        brief=[
+            ("The gentleman with the shovel", [
+                "During the Washington International Horse Show, a lawyer walking to work found himself behind a "
+                "finely dressed rider and, behind the horse, another gentleman in silk, carrying a shovel. The two "
+                "professions looked much alike, except that the man with the shovel never doubted what he was "
+                "looking at.",
+            ]),
+            ("How a claim acquires a pedigree", [
+                "An unsupported assertion goes into a pleading. The pleading goes into a report. The report goes "
+                "into a determination. Then someone counts three documents and calls it corroboration. The paper "
+                "names this epistemological inbreeding: the horse has been entered in three races without ever "
+                "leaving the stable.",
+            ]),
+            ("The first principle", [
+                "The pedigree of the horse does not alter the nature of the deposit. Credentials, offices and "
+                "solemn proceedings can show how an assertion was made. They do not, by themselves, show that "
+                "it is true.",
+            ]),
+            ("What you and I can do", [
+                "Read the source before repeating the claim. Count horses, not reviewers: documents drawing on "
+                "the same source are one witness. Ask who is paid, and at what stage. Make it cheaper to admit "
+                "error than to defend it. And carry a shovel.",
+            ]),
+        ],
+        ask="The full paper is published on Semper and archived on Zenodo.",
+    ),
     dict(
         id="SE-20", slug="obligation-not-devotion", kind="Essay",
         title="Obligation, Not Devotion",
