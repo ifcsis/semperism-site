@@ -103,6 +103,39 @@ HERO = "Constitutions fail less often by usurpation than by consecration."
 # brief: list of (heading, [paragraphs]) — the one-page brief, rendered on site.
 ENTRIES = [
     dict(
+        id="SE-22", slug="pride-economy", kind="Working paper",
+        title="The Pride Economy",
+        sub="The Commodification of Status and the Economics of Human Recognition",
+        meta="Working paper · December 2026",
+        date="2026-12-24",
+        keywords=["status", "positional competition", "compensatory consumption", "insecurity",
+                  "reputational rent-seeking", "school uniforms", "social media", "human welfare", "Semperism"],
+        blurb="Two coats keep you equally warm. One costs $1,500. What is the extra money buying? In three "
+              "versions: one page for young readers, a high school edition, and the full paper.",
+        description="How markets sell status and sometimes the insecurity behind it, and what happens when "
+                    "appearing accomplished pays better than becoming accomplished.",
+        editions=[("One page, for young readers", "/docs/pride-economy-one-page.pdf"),
+                  ("High school edition", "/docs/pride-economy-high-school.pdf"),
+                  ("Full paper", "/docs/pride-economy-full.pdf")],
+        brief=[
+            ("What are you really buying?", [
+                "Think of two coats. Both fit. Both keep you warm. Both will last for years. One costs $50. One costs $1,500. The main difference is a logo on the front.",
+                "What are you buying with that extra $1,450? Do you want to fit in? Do you want people to think you are cool or rich? Do you worry they will not like you if you wear the cheap coat?",
+                "If so, the company is selling you more than a coat. It is selling you a feeling about yourself.",
+                "You work hard for your money. When you pay extra just for a big logo, you are paying to be someone else’s billboard.",
+            ]),
+            ("Who gains when you feel bad?", [
+                "On social media, you can count likes and see who has more. You may keep coming back to see if people think well of you. The site can make money each time you come back.",
+                "If a company makes money each time you feel bad and come back to feel better, does it want you to stop feeling bad?",
+            ]),
+            ("What you and I can do", [
+                "Before you buy, ask: Will this help me do something? Do I really like it? Do I want others to think I am cool? Am I paying to feel good about who I am? Would I still want it if no one saw it?",
+                "You do not need to pay someone to make you important.",
+            ]),
+        ],
+        ask="The paper comes in three versions, free to read.",
+    ),
+    dict(
         id="SE-21", slug="stercoral-epistemology", kind="Working paper",
         title="Stercoral Epistemology",
         sub="On the Production, Distribution, and Professional Management of Equine Excrement",
@@ -1115,7 +1148,7 @@ for x in ENTRIES:
       {('<a class="btn btn-sm" href="%s">Read the full paper &rarr;</a>' % e(FULL_TEXT[x['slug']])) if x['slug'] in FULL_TEXT else ('<a class="btn btn-sm" href="%s">Request the full paper</a>' % e(req_link(x['title'], x['id'])))}
       <a class="req" href="/docs/{x['slug']}.pdf">Download this page as PDF</a>
     </p>
-  </div>
+{"".join(f'    <p><a href="{h}">{e(l)} (PDF)</a></p>' + chr(10) for l, h in x.get("editions", []))}  </div>
   <h3>Cite this brief</h3>
   <p class="cite">{e(cite)}</p>
 </article>"""
