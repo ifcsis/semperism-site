@@ -557,7 +557,7 @@ ENTRIES = [
                 "an inquisition).",
             ]),
             ("The pattern repeats, and cuts both ways", [
-                "The French Terror, Soviet show trials and Maoist struggle sessions each denounced "
+                "The French Terror and the Soviet show trials each denounced "
                 "orthodoxy and rebuilt its architecture. The essay applies the same test against the "
                 "grain, to the Republican Party’s censure and non-recognition of its own dissenters "
                 "after January 2021, and finds the same structure under a different lexicon.",
