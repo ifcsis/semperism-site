@@ -79,6 +79,7 @@ POSTS = [
 # and post URL here, run build.py, and publish. Its brief page and library card
 # then link to the full text instead of offering it by request.
 FULL_TEXT = {
+    "pride-economy": SUBSTACK + "/p/the-pride-economy",
     "stercoral-epistemology": SUBSTACK + "/p/stercoral-epistemology",
     "collaborative-client-centered-curriculum": SUBSTACK + "/p/cccc-collaborative-client-centered",
     "forum-shopping-for-the-apocalypse": SUBSTACK + "/p/forum-shopping-for-the-apocalypse",
@@ -106,8 +107,8 @@ ENTRIES = [
         id="SE-22", slug="pride-economy", kind="Working paper",
         title="The Pride Economy",
         sub="The Commodification of Status and the Economics of Human Recognition",
-        meta="Working paper · December 2026",
-        date="2026-12-24",
+        meta="Working paper · December 2026 · DOI 10.5281/zenodo.25616925",
+        doi="10.5281/zenodo.25616925", date="2026-12-24", author="S. Harrison Knudson", cite_author="Knudson, S. Harrison",
         keywords=["status", "positional competition", "compensatory consumption", "insecurity",
                   "reputational rent-seeking", "school uniforms", "social media", "human welfare", "Semperism"],
         blurb="Two coats keep you equally warm. One costs $1,500. What is the extra money buying? In three "
@@ -1116,7 +1117,7 @@ for x in ENTRIES:
     url = f"{DOMAIN}/{x['slug']}.html"
     year = "2026"
     headx = (f'<meta name="citation_title" content="{e(x["title"])}">\n'
-             f'<meta name="citation_author" content="Knudson, Steele Harrison">\n'
+             f'<meta name="citation_author" content="{e(x.get("cite_author", "Knudson, Steele Harrison"))}">\n'
              f'<meta name="citation_author_orcid" content="https://orcid.org/0009-0004-3600-4115">\n'
              f'<meta name="citation_publication_date" content="{year}">\n'
              f'<meta name="citation_public_url" content="{url}">\n'
@@ -1134,13 +1135,13 @@ for x in ENTRIES:
                    "isPartOf": {"@type": "WebSite", "name": "Semperism", "url": DOMAIN + "/"}}))
     secs = "\n".join(f"  <h2>{e(h)}</h2>\n" + "\n".join(f"  <p>{e(p)}</p>" for p in ps) for h, ps in x["brief"])
     sep = " " if x["title"][-1] in "?!" else ": "
-    cite = f"Knudson, Steele Harrison. “{x['title']}{sep}{x['sub']}.” {x['kind']}, {year}. {url}"
+    cite = f"{x.get('cite_author', 'Knudson, Steele Harrison')}. “{x['title']}{sep}{x['sub']}.” {x['kind']}, {year}. {url}"
     body = f"""<article class="wrap wrap-narrow paper">
   <p class="paper-back"><a href="/library.html">&larr; Library</a></p>
   <span class="eyebrow">{x['id']} &middot; {e(x['kind'])}</span>
   <h1>{e(x['title'])}</h1>
   <p class="paper-sub">{e(x['sub'])}</p>
-  <p class="paper-meta">{e(x['meta'])} &middot; {e(AUTHOR)}</p>
+  <p class="paper-meta">{e(x['meta'])} &middot; {e(x.get('author', AUTHOR))}</p>
 {secs}
   <div class="note paper-ask">
     <p>{e("The full paper is published on Semper, free to read." if x['slug'] in FULL_TEXT else x['ask'])}</p>
