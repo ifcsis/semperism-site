@@ -1038,6 +1038,10 @@ home = f"""<section class="hero wrap hero-emblem">
   </div>
 </section>
 <section class="wrap">
+  <h2 class="section-h">Constraint won</h2>
+  <p>The fight over the Constitution is usually told on a single line: for or against. On that line, James Madison and George Mason stand at opposite ends. Ask a different question, and the two men move. Should those who govern be bound? Both said yes. The line made them enemies. The question makes them neighbors.</p>
+  <p>So the winner was not a side. Constraint won. The greatest victor of their peer review, blind through pseudonyms, was their posterity.</p>
+  <p><a href="/semperism.html#constraint-won">How constraint won &rarr;</a></p>
   <h2 class="section-h">Welcome</h2>
   <p>This library holds my work on the Constitution, conscience and the temptation of power. Starting with <a href="/help-your-neighbor-get-an-id.html"><em>Help Your Neighbor Get an ID</em></a>, every paper I publish includes a section called <strong>What you and I can do</strong>: practical steps any reader can take to help solve the problem the paper names. Describing a problem is not enough. Each paper should leave you with something to do the day you finish reading it.</p>
   <h2 class="section-h">Featured</h2>
@@ -1072,6 +1076,12 @@ fw = f"""<article class="wrap wrap-narrow prose">
   <h2>Federalists and Semperists</h2>
   <p>The Federalists believed structure would suffice: ambition set against ambition, because men are not angels. Hamilton argued in Federalist No. 84 that a bill of rights was unnecessary. The Semperists answered that structure without written prohibition invites the very drift structure is meant to slow.</p>
   <p>Neither side simply won. Madison drafted the Bill of Rights himself — the Semperist program, enacted by its ablest opponent. Federalist architecture without Semperist prohibition would have been a machine without a cage. Semperist prohibition without Federalist architecture would have been a cage without a machine. The founding succeeded because two rival virtues corrected each other. It took 278 days to say yes to a government, and 1,550 days to say what it must not do.</p>
+  <h2 id="constraint-won">Constraint won</h2>
+  <p>The ratification fight is usually told on a single line: for or against. On that line, James Madison and George Mason stand at opposite ends. Ask a different question, and the two men move. Should those who govern be bound? Both said yes. They disagreed about the binding. Madison trusted structure: divided powers, each set to watch the others. Mason wanted the limits written down. The line made them enemies. The question makes them neighbors.</p>
+  <p>The argument was carried on in newspapers, and most of it was signed with borrowed names: Publius, Brutus, the Federal Farmer. Call it a peer review, with no editor but the public. The text had to survive the best case its opponents could make, and it did not survive unchanged. In February 1788 Massachusetts ratified and recommended amendments in the same act, and six of the remaining seven states followed its example. In the language of a journal, the verdict was <em>accept with revisions</em>. The Bill of Rights was the revision.</p>
+  <p>So the winner was not a side. Constraint won. The Constitution came out with structure <em>and</em> written limits, Madison’s binding and Mason’s.</p>
+  <blockquote>The greatest victor of their peer review, blind through pseudonyms, was their posterity.</blockquote>
+  <p>Some of that posterity had to wait, and fight, to be counted. The same Constitution left enslaved people under the unchecked power of other men. When the Reconstruction Amendments came, they came as constraint: more limits, written down, and aimed this time mostly at the states. The review was not finished in 1791. It is not finished now.</p>
   <h2>Anti-consecration architecture</h2>
   <p>On this reading the Constitution fuses Federalist structural design with a Semperist permanent prohibition: no actor and no institution is placed beyond constraint. The officer’s oath under Article VI runs to the Constitution, not to a person, an office or a flag. The Preamble limits the government’s ends; the Bill of Rights limits its means. A purpose statement is as confining as a rights statement.</p>
   <h2>Where the work goes from here</h2>
