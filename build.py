@@ -1196,6 +1196,15 @@ page("404.html", "Not found — Semperism", """<section class="wrap wrap-narrow 
   <p>It may have moved. The <a href="/library.html">library</a> lists everything currently posted.</p>
 </section>""", description="Page not found.")
 
+# UNLISTED (Dec 25, 2026): Governments in Motion. Shared by link only: not in the nav, library or
+# sitemap, and marked noindex. To list it: drop the robots tag and add it to `urls` and the library.
+GIM_BODY = open(os.path.join(ROOT, "governments-in-motion.body.txt"), encoding="utf-8").read()
+page("governments-in-motion.html", "Governments in Motion", GIM_BODY,
+     description="Every country from 1900 to 2025, moving through three questions at once: is power bound by law, who runs the economy, and who counts as a full member.",
+     head_extra='<meta name="robots" content="noindex, nofollow, noarchive">\n')
+for f in ("governments-in-motion.js",):
+    shutil.copy(os.path.join(ROOT, f), OUT)
+
 # Housekeeping files
 with open(os.path.join(OUT, "CNAME"), "w") as f: f.write("semperism.org\n")
 open(os.path.join(OUT, ".nojekyll"), "w").close()
